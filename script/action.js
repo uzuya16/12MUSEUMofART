@@ -29,3 +29,7 @@ $('.btn_close').click(function(){
     k=0;
     return false
 })
+// mobile nav close
+$('.mo_close').click(function () {
+    $('.mo_wrap').hide();
+});

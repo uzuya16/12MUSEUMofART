@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,10 +8,11 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/main.css">
     <!-- Link Swiper's CSS -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
 </head>
+
 <body>
-    
+
     <header>
         <div class="centerbox">
             <h1><a href="#"><img src="images/logo_MUSEUM OF ART.png" alt="logo"></a></h1>
@@ -27,13 +29,14 @@
                     <li><a href="#">SHOP</a></li>
                 </ul>
             </nav>
-           
+
             <div class="icons pc">
                 <a href="#" class="ico_search"><img src="images/icons_search.png" alt="검색"></a>
             </div>
 
             <div class="mo_wrap mo">
                 <div class="mo_navbox">
+                    <a href="#" class="mo_close"></a> 
                     <div class="mo_icons"></div>
                     <nav class="mo_nav"></nav>
                 </div>
@@ -68,8 +71,8 @@
                 </div>
             </div>
         </div>
-    </div>       
-  
+    </div>
+
     <div class="swiper-pagination"></div>
 
     <div class="section_box">
@@ -142,11 +145,12 @@
                             &lt;PLAY WITH ME&gt;
                         </span>
                         <p>
-                            처음으로 선보이는 관람객 참여형 프로젝트이다. 관람객이 'PLAY WITH ME' 프로젝트를 통해 ‘현대미술은 어렵다’는 편견을 깨고 놀이하듯이 현대미술을 즐길 수 있기를 희망한다.
+                            처음으로 선보이는 관람객 참여형 프로젝트이다. 관람객이 'PLAY WITH ME' 프로젝트를 통해 ‘현대미술은 어렵다’는 편견을 깨고 놀이하듯이 현대미술을 즐길 수
+                            있기를 희망한다.
                         </p>
                         <div class="btn_box">
                             <a href="#" class="btn">
-                                PROGRAM 
+                                PROGRAM
                                 <img src="images/btn_arrow.png" alt="">
                             </a>
                         </div>
@@ -178,26 +182,24 @@
                         <span class="btn_rignt"><img src="images/arrow2.png" alt="화살표"></span>
                     </div>
                     <div class="pagination">
-                        
+
                     </div>
                 </div>
             </div>
             <div class="right_cont">
                 <div class="textbox">
-                    <strong>제목</strong>
+                    <strong>페트라 콜린스: fangirl</strong>
                     <em>2025.08.29 ~ 2025.12.31</em>
                     <p>세계적인 비주얼 아티스트이자 멀티 크리에이터 ‘페트라 콜린스Petra Collins’의 국내 최초 대규모 개인전 ‘페트라 콜린스: fangirl’을 개최한다.</p>
-                    <p>이번 전시는 작가의 초기 사진 작업부터 최근 프로젝트에 이르기까지 총 500여 점의 작품을 망라하며, 사진·영상·설치·패션·매거진·아카이브 등 다양한 매체를 통해 그녀가 구축해온 독창적인 시각 언어와 세계관을 입체적으로 조망한다. 특히 전 세계 최초로 마련된 페트라 콜린스의 개인전이라는 점에서 의미가 크다.</p>
+                    <p>이번 전시는 작가의 초기 사진 작업부터 최근 프로젝트에 이르기까지 총 500여 점의 작품을 망라하며, 사진·영상·설치·패션·매거진·아카이브 등 다양한 매체를 통해 그녀가
+                        구축해온 독창적인 시각 언어와 세계관을 입체적으로 조망한다. 특히 전 세계 최초로 마련된 페트라 콜린스의 개인전이라는 점에서 의미가 크다.</p>
                     <div class="btn_box">
-                    <a href="#" class="btn">
-                        MORE
-                        <img src="images/btn_arrow.png" alt="">
-                    </a>
+                        <a href="#" class="btn">
+                            MORE
+                            <img src="images/btn_arrow.png" alt="">
+                        </a>
+                    </div>
                 </div>
-                </div>
-
-           
-
             </div>
         </section>
 
@@ -260,52 +262,52 @@
     <!-- Initialize Swiper -->
     <script>
         var swiper = new Swiper(".visual", {
-        spaceBetween: 30,
-        autoplay: {
-            delay: 2500,
-            disbleOnInteraction: false,
-        },
-        effect: "fade",
-        pagination: {
-            el: ".swiper-pagination",
-            clickable: true,
-        },
+            spaceBetween: 30,
+            autoplay: {
+                delay: 2500,
+                disbleOnInteraction: false,
+            },
+            effect: "fade",
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
         });
     </script>
     <script>
         var swiper = new Swiper(".part1_slidebox", {
-        spaceBetween: 30,
-        autoplay: {
-            delay: 2500,
-            disbleOnInteraction: false,
-        },
-        navigation: {
-        nextEl: ".btn_rignt",
-        prevEl: ".btn_left",
-        },
-        loop: true,
-        slidesPerView: 1,   // 기본 (모바일)
-        spaceBetween: 28,
-
-        // 반응형 옵션
-        breakpoints: {
-            640: {  // 화면이 640px 이상일 때
-            slidesPerView: 2,
-            spaceBetween: 15,
+            spaceBetween: 30,
+            autoplay: {
+                delay: 2500,
+                disbleOnInteraction: false,
             },
-            1024: { // 화면이 1024px 이상일 때
-            slidesPerView: 3,
-            spaceBetween: 20,
+            navigation: {
+                nextEl: ".btn_rignt",
+                prevEl: ".btn_left",
             },
-            1440: { // 화면이 1440px 이상일 때
-            slidesPerView: 3.8,
+            loop: true,
+            slidesPerView: 1,   // 기본 (모바일)
             spaceBetween: 28,
+
+            // 반응형 옵션
+            breakpoints: {
+                640: {  // 화면이 640px 이상일 때
+                    slidesPerView: 2,
+                    spaceBetween: 15,
+                },
+                1024: { // 화면이 1024px 이상일 때
+                    slidesPerView: 3,
+                    spaceBetween: 20,
+                },
+                1440: { // 화면이 1440px 이상일 때
+                    slidesPerView: 3.8,
+                    spaceBetween: 28,
+                },
             },
-        },
-    });
+        });
     </script>
 
-<script>
+    <script>
         let slideW = $('.slide_img').width();
         let slideH = $('.slide_img').height();
         let slideLiLength = $('.slide_img li').length;
@@ -313,114 +315,58 @@
         let time = 3000;
         let speed = 1000;
         let autoClick = setTimeout(rightClick, time)
-        
-        $('.slide_img li').css({width:slideW, height:slideH});
+
+        $('.slide_img li').css({ width: slideW, height: slideH });
         $('.slide_img ul').width(slideW * slideLiLength);
 
-        $(window).resize(function(){
+        $(window).resize(function () {
             slideW = $('.slide_img').width();
             slideH = $('.slide_img').height();
             lideLiLength = $('.slide_img li').length;
-            $('.slide_img li').css({width:slideW, height:slideH});
+            $('.slide_img li').css({ width: slideW, height: slideH });
             $('.slide_img ul').width(slideW * slideLiLength);
         })
-        // 첫번째 방법
-        // 버튼 초기 모습
-        // $('.section3 .btn_left').css({opacity:0.3, pointerEvents :'none'})
-        // $('.section3 .btn_rignt').click(function(){
-        //     clickSu++
-        //     $('.slide_img ul').animate({left:-slideW * clickSu})
-        //     $('.section3 .btn_left').css({opacity:1, pointerEvents :''})
-        //     if(clickSu >=2 ){
-        //         $('.section3 .btn_rignt').css({opacity:0.3, pointerEvents :'none'})
-        //     }
-        //     let slideTitle = $('.slide_img li').eq(clickSu).find('img').attr('data-title');
-        //     $('.right_cont strong').text(slideTitle);
 
-
-        // })
-        // $('.section3 .btn_left').click(function(){
-        //     clickSu--
-        //     $('.slide_img ul').animate({left:-slideW * clickSu})
-        //     $('.section3 .btn_rignt').css({opacity:1, pointerEvents:''})
-        //     if(clickSu <= 0 ){
-        //         $('.section3 .btn_left').css({opacity:0.3, pointerEvents :'none'})
-            
-        //     }
-        // })
-
-        //두번째 방법
-        // let liLength = $('.section3 .slide_img li').length;
-        // $('.section3 .btn_rignt').click(function(){
-        //     clickSu++
-        //     if(clickSu >= liLength){
-        //         clickSu = 0
-        //     }
-        //     $('.section3 .slide_img ul').animate({left:-slideW * clickSu})
-        // })
-        // $('.section3 .btn_left').click(function(){
-        //     clickSu--
-        //     if(clickSu < 0){
-        //         clickSu = liLength-1
-        //     }
-        //     $('.section3 .slide_img ul').animate({left:-slideW * clickSu}) 
-        // })
-
-        //  초기모습
-        // $('bigimg img').attr('src',$('.slide_img li').eq(slideLiLength -1).find('img').attr('src'));
 
         //세번째 방법
-        $('.section3 .btn_rignt').click(function(){
+        $('.section3 .btn_rignt').click(function () {
             clearTimeout(autoClick);
-            $('.section3 .slide_img ul').animate({left:-slideW}, speed, function(){
+            $('.section3 .slide_img ul').animate({ left: -slideW }, speed, function () {
                 $('.section3 .slide_img li').eq(0).appendTo('.slide_img ul')
-                $('.section3 .slide_img ul').css({left:0});
+                $('.section3 .slide_img ul').css({ left: 0 });
             });
-            // let firstImgSrc = $('.slide_img li').eq(0).find('img').attr('src');
-            //     $('bigimg img').attr('src',firstImgSrc);
             autoClick = setTimeout(rightClick, time);
         })
 
 
 
-        $('.section3 .btn_left').click(function(){
+        $('.section3 .btn_left').click(function () {
             clearTimeout(autoClick);
             $('.section3 .slide_img li').eq(2).prependTo('.slide_img ul');
-            $('.section3 .slide_img ul').css({left:-slideW});
-            $('.section3 .slide_img ul').animate({left:0}, speed);
+            $('.section3 .slide_img ul').css({ left: -slideW });
+            $('.section3 .slide_img ul').animate({ left: 0 }, speed);
             autoClick = setTimeout(rightClick, time);
         })
 
-        // pagination
-        // for(let i = 0 ; i<slideLiLength ; i++){
-        //     $('.pagination').append('<span></span>')
-        // }
-        // $('.pagination span').eq(0).addClass('on');
-        // $('.pagination span').click(function(){
-        //     $('.section3 .slide_img ul').animate({left:-slideW}, 300, function(){
-        //         $('.section3 .slide_img li').eq(0).appendTo('.slide_img ul')
-        //         $('.section3 .slide_img ul').css({left:0})
-        //     });
-        // })
 
-        
-        
-        function rightClick(){
+
+        function rightClick() {
             $('.section3 .btn_rignt').click()
         }
 
 
-    
 
-    $('.mo_nav').html($('.pc_nav').html());
-    $('.mo_icons').html($('.icons').html());
 
-    //  mo nav
-    $('.hamburger').click(function(){
-        $('.mo_wrap').show()
-    })
-    
+        $('.mo_nav').html($('.pc_nav').html());
+        $('.mo_icons').html($('.icons').html());
 
-</script>
+        //  mo nav
+        $('.hamburger').click(function () {
+            $('.mo_wrap').show()
+        })
+
+
+    </script>
 </body>
+
 </html>
